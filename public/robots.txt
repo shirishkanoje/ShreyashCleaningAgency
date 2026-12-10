@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shreyashcleaningagencynashik.vercel.app/sitemap.xml
